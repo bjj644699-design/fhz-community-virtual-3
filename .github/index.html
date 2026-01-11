@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FHZ COMMUNITY VIRTUAL</title>
+  <meta name="description" content="FHZ COMMUNITY VIRTUAL - Venda de itens Roblox com segurança, rapidez e confiança." />
+  <style>
+    :root{
+      --red:#b30000;
+      --dark-red:#7a0000;
+      --gold:#d4af37;
+      --black:#0f0f0f;
+      --white:#ffffff;
+      --gray:#1c1c1c;
+    }*{box-sizing:border-box;margin:0;padding:0;font-family:Arial, Helvetica, sans-serif}
+
+body{
+  background:linear-gradient(180deg, var(--black), #160000);
+  color:var(--white);
+}
+
+header{
+  background:linear-gradient(90deg, var(--dark-red), var(--red));
+  padding:20px;
+  border-bottom:3px solid var(--gold);
+}
+
+.container{max-width:1100px;margin:auto;padding:20px}
+
+.logo{
+  font-size:28px;
+  font-weight:bold;
+  color:var(--gold);
+  letter-spacing:2px;
+}
+
+nav{
+  margin-top:10px;
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  transition:.3s;
+}
+
+nav a:hover{color:var(--gold)}
+
+.hero{
+  padding:60px 20px;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:40px;
+  color:var(--gold);
+}
+
+.hero p{
+  margin-top:15px;
+  font-size:18px;
+  opacity:.9;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:15px 30px;
+  background:var(--gold);
+  color:black;
+  font-weight:bold;
+  text-decoration:none;
+  border-radius:8px;
+  transition:.3s;
+}
+
+.btn:hover{background:#ffd966}
+
+section h2{
+  color:var(--gold);
+  margin-bottom:20px;
+  text-align:center;
+  font-size:30px;
+}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:var(--gray);
+  border:2px solid var(--dark-red);
+  border-radius:12px;
+  padding:20px;
+  text-align:center;
+  transition:.3s;
+}
+
+.card:hover{border-color:var(--gold);transform:translateY(-5px)}
+
+.card h3{color:var(--gold);margin-bottom:10px}
+
+.price{
+  font-size:22px;
+  margin:10px 0;
+  color:#ffd966;
+}
+
+.card p{font-size:14px;opacity:.85}
+
+.card a{
+  display:block;
+  margin-top:15px;
+  padding:12px;
+  background:var(--red);
+  color:white;
+  text-decoration:none;
+  border-radius:6px;
+  font-weight:bold;
+  transition:.3s;
+}
+
+.card a:hover{background:var(--gold);color:black}
+
+.about, .contact{
+  margin-top:60px;
+  text-align:center;
+}
+
+.contact p{margin-bottom:10px}
+
+footer{
+  margin-top:60px;
+  background:black;
+  border-top:2px solid var(--gold);
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+  opacity:.8;
+}
+
+@media(max-width:600px){
+  .hero h1{font-size:30px}
+  nav{justify-content:center}
+}
+
+  </style>
+</head>
+<body><header>
+  <div class="container">
+    <div class="logo">FHZ COMMUNITY VIRTUAL</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header><section class="hero" id="inicio">
+  <div class="container">
+    <h1>Venda de Itens Roblox com Segurança</h1>
+    <p>Gamepasses, itens exclusivos e serviços digitais com entrega rápida e confiança total.</p>
+    <a class="btn" href="#produtos">Ver Produtos</a>
+  </div>
+</section><section id="produtos">
+  <div class="container">
+    <h2>Loja por Jogos</h2><h3 style="color:var(--gold);margin:30px 0 15px;">🎮 Blox Fruits</h3>
+<div class="products">
+  <div class="card">
+    <span style="background:gold;color:black;padding:5px 10px;border-radius:6px;font-size:12px;">⚡ Oferta Relâmpago</span>
+    <img src="https://via.placeholder.com/300x160" style="width:100%;border-radius:8px;margin:10px 0;" />
+    <h3>Conta LV 2800 + Dough V2</h3>
+    <p>Entrega automática in-game</p>
+    <div class="price">R$ 18,99</div>
+    <a href="#confirmacao">Comprar</a>
+  </div>
+
+  <div class="card">
+    <span style="background:#8b0000;color:white;padding:5px 10px;border-radius:6px;font-size:12px;">❌ Esgotado</span>
+    <img src="https://via.placeholder.com/300x160" style="width:100%;border-radius:8px;margin:10px 0;" />
+    <h3>Conta 10M Bounty</h3>
+    <p>Item indisponível no momento</p>
+    <div class="price">R$ 69,90</div>
+    <a style="background:gray;pointer-events:none;">Indisponível</a>
+  </div>
+</div>
+
+<h3 style="color:var(--gold);margin:40px 0 15px;">🎮 Outros Jogos</h3>
+<div class="products">
+  <div class="card"><h3>Steal a Brainrot</h3><p>Itens e progressões</p><a href="#confirmacao">Ver itens</a></div>
+  <div class="card"><h3>Plants vs Brainrots</h3><p>Upgrades especiais</p><a href="#confirmacao">Ver itens</a></div>
+  <div class="card"><h3>99 Noites na Floresta</h3><p>Itens raros</p><a href="#confirmacao">Ver itens</a></div>
+  <div class="card"><h3>Grow a Garden</h3><p>Boosts e moedas</p><a href="#confirmacao">Ver itens</a></div>
+  <div class="card"><h3>The Forge</h3><p>Equipamentos</p><a href="#confirmacao">Ver itens</a></div>
+</div>
+
+  </div>
+</section><section class="about" id="sobre">
+  <div class="container">
+    <h2>Sobre Nós</h2>
+    <p>A <strong>FHZ COMMUNITY VIRTUAL</strong> é uma comunidade focada em vendas digitais para Roblox, oferecendo segurança, transparência e suporte dedicado para nossos clientes.</p>
+  </div>
+</section><section class="contact" id="contato">
+  <div class="container">
+    <h2>Contato</h2>
+    <p>🛡️ Compras 100% digitais com entrega rápida</p>
+    <p>📧 Suporte por e-mail após o pagamento</p>
+  </div>
+</section><section class="about" id="pix">
+  <div class="container">
+    <h2>Pagamento via Pix</h2>
+    <p>Pague de forma rápida e segura utilizando Pix.</p>
+    <div class="card" style="max-width:500px;margin:20px auto;">
+      <h3>Chave Pix (E-mail)</h3>
+      <div class="price">tamaramichelle1982@gmail.com</div>
+      <p>Após o pagamento, a entrega do item é realizada conforme combinado na descrição do produto.</p>
+      <p><strong>Importante:</strong> confira o valor antes de pagar.</p>
+    </div>
+  </div>
+</section><footer>
+  © 2026 FHZ COMMUNITY VIRTUAL — Todos os direitos reservados
+</footer><section id="confirmacao" class="about">
+  <div class="container">
+    <h2>Confirmação de Pagamento</h2>
+    <p>Após pagar via Pix, envie o comprovante e o nome do item adquirido pelo meio de contato informado no anúncio.</p>
+    <p>A entrega será realizada conforme descrito no produto.</p>
+  </div>
+</section></body>
+  </html>
